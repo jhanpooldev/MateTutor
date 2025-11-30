@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "187216843088",
+    "project_id": "matetutor-990bf",
+    "storage_bucket": "matetutor-990bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187216843088:android:01328c74aba9ffbac11c55",
+        "android_client_info": {
+          "package_name": "com.example.mate_tutor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnL5zGrF3aPVvZIBkzVqSx3cvnKcFI-Ts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
